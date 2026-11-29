@@ -197,6 +197,9 @@
   "6683416a-5820-4cd0-b28a-60a53239e9ef-0-0": {
     "display_name": "Lithoform Engine -- Zendikar Rising -- 245"
   },
+  "59faa45d-868b-4bc7-934c-0e077642e129-0-0": {
+    "display_name": "Loran of the Third Path -- The Brothers' War -- 12"
+  },
   "69d97af0-8af0-4124-b56f-2633d34e5574-0-0": {
     "display_name": "Lotho, Corrupt Shirriff (Extended Art) -- The Lord of the Rings: Tales of Middle-earth -- 370"
   },
@@ -256,6 +259,9 @@
   },
   "15856326-d943-476a-9d31-898b9f990bb6-0-0": {
     "display_name": "Panharmonicon -- Kaladesh -- 226"
+  },
+  "a2cfcf67-f83c-43af-9e2d-5513fcdde835-0-0": {
+    "display_name": "Plaza of Heroes -- Dominaria United -- 252"
   },
   "ff2f5f58-9a95-4ca6-93a0-813738f0072f-0-0": {
     "display_name": "Polluted Delta -- Khans of Tarkir -- 239"
@@ -337,6 +343,9 @@
   },
   "47a6234f-309f-4e03-9263-66da48b57153-0-0": {
     "display_name": "Solitude -- Modern Horizons 2 -- 32"
+  },
+  "d96266b3-a7cb-40ce-a328-ac13719fe5f0-0-0": {
+    "display_name": "Soul Warden -- Modern Masters 2017 -- 24"
   },
   "74b4c336-5d4c-4bc5-b82a-35084a6ad808-0-0": {
     "display_name": "Spellseeker -- Battlebond -- 41"
@@ -472,8 +481,5 @@
   },
   "20bb8c55-4b0b-425f-8201-b54fa2fdde86-0-0": {
     "display_name": "The Theorist, Jace Beleren -- Reality Fracture -- 43"
-  },
-  "686f3a25-305d-4f02-8972-eba7b8e9635f-0-0": {
-    "display_name": "Flickering Hound -- Reality Fracture -- 7"
   }
 }
