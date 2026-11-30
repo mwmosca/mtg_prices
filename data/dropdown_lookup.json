@@ -104,9 +104,6 @@
   "cd8dc8a5-3b53-4860-af60-6386e8c0010f-0-0": {
     "display_name": "Ensnaring Bridge -- Masters 25 -- 224"
   },
-  "2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa-0-0": {
-    "display_name": "Ephemerate -- Modern Horizons -- 7"
-  },
   "7be5092f-cd24-4aea-824e-67b9767019b2-1-0": {
     "display_name": "Ephemerate (Showcase) -- Strixhaven Mystical Archive -- 5 -- Foil"
   },
@@ -212,6 +209,9 @@
   "45026d57-0324-4312-8b86-2e7d4f581ee9-0-0": {
     "display_name": "Marsh Flats -- Zendikar -- 219"
   },
+  "b38b6760-616f-4b11-8ce7-ac1223c7fd53-0-0": {
+    "display_name": "Minas Tirith -- The Lord of the Rings: Tales of Middle-earth -- 256"
+  },
   "470047c9-6775-40be-8250-de8d0442976b-0-0": {
     "display_name": "Misdirection -- Conspiracy -- 102"
   },
@@ -259,9 +259,6 @@
   },
   "15856326-d943-476a-9d31-898b9f990bb6-0-0": {
     "display_name": "Panharmonicon -- Kaladesh -- 226"
-  },
-  "a2cfcf67-f83c-43af-9e2d-5513fcdde835-0-0": {
-    "display_name": "Plaza of Heroes -- Dominaria United -- 252"
   },
   "ff2f5f58-9a95-4ca6-93a0-813738f0072f-0-0": {
     "display_name": "Polluted Delta -- Khans of Tarkir -- 239"
@@ -319,9 +316,6 @@
   },
   "10418027-7b05-49e7-8ff4-6a03e3fb656b-0-0": {
     "display_name": "Seething Song -- Ninth Edition -- 216"
-  },
-  "0ee67808-abe3-4755-83a0-03681ad5f82f-0-0": {
-    "display_name": "Seize the Day -- Ultimate Masters -- 147"
   },
   "939c6e19-4b27-4023-bb9c-ae440f91e21c-0-0": {
     "display_name": "Shadowspear -- Theros Beyond Death -- 236"
@@ -400,6 +394,9 @@
   },
   "3b214b6f-4734-4200-8467-92d7e3469b5d-0-0": {
     "display_name": "Tezzeret the Seeker -- Shards of Alara -- 60"
+  },
+  "e0af8436-797b-4e1f-b21a-d8e93701c3c9-0-0": {
+    "display_name": "The Water Crystal -- Final Fantasy -- 85"
   },
   "310a1c46-8331-4a09-9fcb-d942f8102364-0-0": {
     "display_name": "Thoughtseize -- Iconic Masters -- 110"
