@@ -104,9 +104,6 @@
   "cd8dc8a5-3b53-4860-af60-6386e8c0010f-0-0": {
     "display_name": "Ensnaring Bridge -- Masters 25 -- 224"
   },
-  "2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa-0-0": {
-    "display_name": "Ephemerate -- Modern Horizons -- 7"
-  },
   "7be5092f-cd24-4aea-824e-67b9767019b2-1-0": {
     "display_name": "Ephemerate (Showcase) -- Strixhaven Mystical Archive -- 5 -- Foil"
   },
@@ -218,9 +215,6 @@
   "45026d57-0324-4312-8b86-2e7d4f581ee9-0-0": {
     "display_name": "Marsh Flats -- Zendikar -- 219"
   },
-  "b38b6760-616f-4b11-8ce7-ac1223c7fd53-0-0": {
-    "display_name": "Minas Tirith -- The Lord of the Rings: Tales of Middle-earth -- 256"
-  },
   "470047c9-6775-40be-8250-de8d0442976b-0-0": {
     "display_name": "Misdirection -- Conspiracy -- 102"
   },
@@ -271,6 +265,9 @@
   },
   "55707746-da6e-46e5-a5ca-7ac843fdc38e-0-0": {
     "display_name": "Phelia, Exuberant Shepherd -- Modern Horizons 3 -- 40"
+  },
+  "a2cfcf67-f83c-43af-9e2d-5513fcdde835-0-0": {
+    "display_name": "Plaza of Heroes -- Dominaria United -- 252"
   },
   "ff2f5f58-9a95-4ca6-93a0-813738f0072f-0-0": {
     "display_name": "Polluted Delta -- Khans of Tarkir -- 239"
@@ -380,6 +377,9 @@
   "948b026c-cfce-462b-afb6-7a383bd121de-0-0": {
     "display_name": "Summoner's Pact -- Future Sight -- 139"
   },
+  "47ad789b-a519-4f90-91fc-e45f41dbbf22-1-0": {
+    "display_name": "Swamp (Promo) -- Grand Prix Promos -- 2018c -- Foil"
+  },
   "9d968dde-c406-48ef-a1ab-373aebc24693-0-0": {
     "display_name": "Swan Song -- Commander 2016 -- 98"
   },
@@ -407,6 +407,9 @@
   "3b214b6f-4734-4200-8467-92d7e3469b5d-0-0": {
     "display_name": "Tezzeret the Seeker -- Shards of Alara -- 60"
   },
+  "e0af8436-797b-4e1f-b21a-d8e93701c3c9-0-0": {
+    "display_name": "The Water Crystal -- Final Fantasy -- 85"
+  },
   "310a1c46-8331-4a09-9fcb-d942f8102364-0-0": {
     "display_name": "Thoughtseize -- Iconic Masters -- 110"
   },
@@ -433,6 +436,9 @@
   },
   "15faa763-b897-4e86-b094-73f3236291a9-0-0": {
     "display_name": "Verdant Catacombs -- Modern Masters 2017 -- 249"
+  },
+  "df606cf5-67dc-46f4-8c79-1d2f1d054391-0-0": {
+    "display_name": "Virtue of Knowledge // Vantress Visions -- Wilds of Eldraine -- 76"
   },
   "329a8738-3e17-403a-857a-0ba529ce8cd1-0-0": {
     "display_name": "Walking Ballista -- Aether Revolt -- 181"
