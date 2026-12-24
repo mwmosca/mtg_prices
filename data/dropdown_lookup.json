@@ -89,9 +89,6 @@
   "b695048a-9809-417b-999f-0818006d8344-0-0": {
     "display_name": "Deserted Beach (Promo) -- Innistrad: Midnight Hunt Promos -- 260p"
   },
-  "5d6b5054-2224-4f68-9d82-3ed17c5dacc4-0-0": {
-    "display_name": "Dovin's Veto -- War of the Spark -- 193"
-  },
   "98b0a4a8-9319-451b-9b79-b0bca7a41e91-0-0": {
     "display_name": "Drannith Magistrate -- Ikoria: Lair of Behemoths -- 11"
   },
@@ -275,6 +272,9 @@
   "55707746-da6e-46e5-a5ca-7ac843fdc38e-0-0": {
     "display_name": "Phelia, Exuberant Shepherd -- Modern Horizons 3 -- 40"
   },
+  "d2e27911-87cb-49a0-a34f-6afe4bddd592-0-0": {
+    "display_name": "Phyrexian Metamorph -- New Phyrexia -- 42"
+  },
   "a2cfcf67-f83c-43af-9e2d-5513fcdde835-0-0": {
     "display_name": "Plaza of Heroes -- Dominaria United -- 252"
   },
@@ -373,9 +373,6 @@
   },
   "94d1fc0f-5c8b-4e47-aaf8-8888c025f70f-0-0": {
     "display_name": "Strionic Resonator -- Magic 2014 -- 224"
-  },
-  "acfcf183-9c87-4a62-988c-3bedc9d87c12-0-0": {
-    "display_name": "Sudden Spoiling -- Commander 2014 -- 164"
   },
   "4550b26a-3a73-4724-99d5-1e0a52c36701-0-0": {
     "display_name": "Summoner's Pact -- Masters 25 -- 189"
